@@ -1,30 +1,30 @@
 class WishAgent < Formula
   desc "Self-hosted AI agent server and web app with shell tools and many model providers"
   homepage "https://github.com/WindustH/wish-app"
-  version "0.2.13"
+  version "0.3.1"
   license "MIT"
 
   conflicts_with "tcl-tk", because: "both install a `wish` binary"
 
   on_macos do
     on_arm do
-      url "https://github.com/WindustH/wish-app/releases/download/v0.2.13/wish-agent-0.2.13-aarch64-apple-darwin.tar.gz"
-      sha256 "05495509ad4328eb882d3cddeb69328676587c329d39349e125dbaa5fe62f32e"
+      url "https://github.com/WindustH/wish-app/releases/download/v0.3.1/wish-agent-0.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "a7774e9a36755db659615c3c6330061ffb6e14d0fb49a3eddaab98a5c2510ef5"
     end
     on_intel do
-      url "https://github.com/WindustH/wish-app/releases/download/v0.2.13/wish-agent-0.2.13-x86_64-apple-darwin.tar.gz"
-      sha256 "bd69d05f20b5a6fd9c1dcc014ae6bd50a0675afa138c6a28a530ec3b0e57d168"
+      url "https://github.com/WindustH/wish-app/releases/download/v0.3.1/wish-agent-0.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "f9e48e749526761efeef1de05a45ab792ef413c8fc89a382dc1a4e8ca66f0602"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/WindustH/wish-app/releases/download/v0.2.13/wish-agent-0.2.13-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a9621967f39010eaaed97ba0c88fcdee64893ca20a3fda3cf5569e351afeca0f"
+      url "https://github.com/WindustH/wish-app/releases/download/v0.3.1/wish-agent-0.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "80698702551313c9bf60baf03be488bf515612f537b4b9d04924a913e6c7e437"
     end
     on_intel do
-      url "https://github.com/WindustH/wish-app/releases/download/v0.2.13/wish-agent-0.2.13-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "35f6b69361d3ca25cdbfe5112519c5ac6769c733da4d5e156b81fe83d56d7a6b"
+      url "https://github.com/WindustH/wish-app/releases/download/v0.3.1/wish-agent-0.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "21dab7e0f71bb276b918b94a3b317427215a8e7afe249dcbcf1db6eaf8ed58ff"
     end
   end
 
